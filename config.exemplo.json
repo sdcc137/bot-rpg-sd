@@ -1,0 +1,13 @@
+{
+  "dono": "5585999999999",
+  "donoLid": "",
+  "administradores": [],
+  "administradoresLid": [],
+  "moderadores": [],
+  "moderadoresLid": [],
+  "gruposPermitidos": [],
+  "rateLimit": {
+    "maxComandos": 20,
+    "janelaSegundos": 60
+  }
+}
